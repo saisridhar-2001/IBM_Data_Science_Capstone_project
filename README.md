@@ -1,2 +1,2 @@
 # IBM_Data_Science_Capstone_project
-This Repository Consist of IBM_Data_Science_Capstone_project
+This repository consists of IBM_Data_Science_Capstone_project
